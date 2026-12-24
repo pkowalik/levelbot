@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "levelbot-robot"
+version = "0.1.0"
+description = "Software for LevelBot, an open-source robot that maps how flat a floor is"
+readme = { text = "Software for the LevelBot floor flatness robot. See the project README.", content-type = "text/plain" }
+requires-python = ">=3.9"
+license = { text = "Apache-2.0" }
+dependencies = ["numpy>=1.24", "scipy>=1.10", "opencv-python-headless>=4.7", "ezdxf>=1.0", "Pillow>=10.1"]
+
+[project.optional-dependencies]
+robot = ["pyserial>=3.5"]
+dev = ["pytest"]
+
+[project.scripts]
+levelbot = "levelbot.cli:main"
+
+[tool.setuptools]
+packages = ["levelbot"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]

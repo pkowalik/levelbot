@@ -1,0 +1,10 @@
+__pycache__/
+*.egg-info/
+.pytest_cache/
+build/
+/robot.json
+/markers.json
+/rough_markers.json
+/floor.html
+/reader.png
+/map-*.json
